@@ -1,0 +1,28 @@
+.click-particle {
+  position: fixed;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%) translate(0, 0) scale(1);
+  opacity: 1;
+  transition: transform 700ms cubic-bezier(.2,.8,.2,1), opacity 700ms ease;
+  will-change: transform, opacity;
+  z-index: 9999;
+  mix-blend-mode: screen;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.click-particle.animate {
+  transform: translate(-50%, -50%) translate(var(--tx), var(--ty)) scale(0.38);
+  opacity: 0;
+}
+
+/* Optional smaller particles for high-DPI */
+@media (prefers-reduced-motion: reduce) {
+  .click-particle {
+    transition: none;
+    opacity: 0.6;
+  }
+  .click-particle.animate { opacity: 0; }
+}

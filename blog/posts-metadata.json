@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "slug": "react-modern-web",
+    "title": "React ile Modern Web Uygulamaları Geliştirmek",
+    "excerpt": "React kullanarak nasıl daha verimli ve modern web uygulamaları geliştirebileceğinizi öğrenin.",
+    "image": "https://images.unsplash.com/photo-1657812159077-90649115008c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXZlbG9wbWVudCUyMGRlc2lnbnxlbnwxfHx8fDE3NzU1NTQ2ODN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "date": "5 Nisan 2026",
+    "readTime": "8 dk",
+    "category": "Web Geliştirme",
+    "tags": ["React", "JavaScript", "Frontend"],
+    "filename": "1-react-modern-web.md"
+  },
+  {
+    "id": 2,
+    "slug": "renk-psikolojisi",
+    "title": "UI/UX Tasarımında Renk Psikolojisi",
+    "excerpt": "Renkler kullanıcı deneyimini nasıl etkiler? Modern tasarım prensipleriyle renk kullanımını keşfedin.",
+    "image": "https://images.unsplash.com/photo-1774649704786-298b96807db5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjcmVhdGl2ZSUyMGNvZGluZyUyMGFydHxlbnwxfHx8fDE3NzU1NTQ2ODR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "date": "2 Nisan 2026",
+    "readTime": "6 dk",
+    "category": "Tasarım",
+    "tags": ["UI/UX", "Tasarım", "Renkler"],
+    "filename": "2-renk-psikolojisi.md"
+  },
+  {
+    "id": 3,
+    "slug": "typescript-guvenlik",
+    "title": "TypeScript ile Tip Güvenli Kodlama",
+    "excerpt": "TypeScript kullanarak daha güvenli ve sürdürülebilir kod yazmayı öğrenin.",
+    "image": "https://images.unsplash.com/photo-1607798748738-b15c40d33d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGRldmVsb3BlciUyMHNldHVwfGVufDF8fHx8MTc3NTU1NDY4NHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "date": "28 Mart 2026",
+    "readTime": "10 dk",
+    "category": "Programlama",
+    "tags": ["TypeScript", "JavaScript", "Best Practices"],
+    "filename": "3-typescript-guvenlik.md"
+  },
+  {
+    "id": 4,
+    "slug": "css-animasyon",
+    "title": "CSS Animasyonları ile Etkileşimli Tasarımlar",
+    "excerpt": "Modern CSS animasyon teknikleriyle web sitenizi canlandırın.",
+    "image": "https://images.unsplash.com/photo-1775185172785-4bbd6b0fc8f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHxkaWdpdGFsJTIwaW5ub3ZhdGlvbiUyMGFic3RyYWN0fGVufDF8fHx8MTc3NTU0NTM1NHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "date": "25 Mart 2026",
+    "readTime": "7 dk",
+    "category": "Frontend",
+    "tags": ["CSS", "Animasyon", "Web Tasarım"],
+    "filename": "4-css-animasyon.md"
+  },
+  {
+    "id": 5,
+    "slug": "api-integration",
+    "title": "API Entegrasyonu: REST vs GraphQL",
+    "excerpt": "Backend ile iletişim kurarken hangi yaklaşımı seçmelisiniz?",
+    "image": "https://images.unsplash.com/photo-1683701251422-912fe98f2b5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB0ZWNobm9sb2d5JTIwd29ya3NwYWNlfGVufDF8fHx8MTc3NTQ4MjIzNXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "date": "20 Mart 2026",
+    "readTime": "12 dk",
+    "category": "Backend",
+    "tags": ["API", "REST", "GraphQL"],
+    "filename": "5-api-integration.md"
+  },
+  {
+    "id": 6,
+    "slug": "responsive-tasarim",
+    "title": "Responsive Tasarım İlkeleri 2026",
+    "excerpt": "Mobil-first yaklaşımla her cihazda mükemmel görünen siteler oluşturun.",
+    "image": "https://images.unsplash.com/photo-1732210038531-9cefab37885a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx5b3VuZyUyMHByb2dyYW1tZXIlMjBjb2Rpbmd8ZW58MXx8fHwxNzc1NTU0NjgyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "date": "15 Mart 2026",
+    "readTime": "9 dk",
+    "category": "Responsive",
+    "tags": ["Responsive", "Mobile", "Design"],
+    "filename": "6-responsive-tasarim.md"
+  }
+]

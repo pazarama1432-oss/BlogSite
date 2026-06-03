@@ -1,0 +1,109 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Custom Play Button Cursor */
+* {
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><polygon points="8,4 8,28 24,16" fill="%233B82F6" stroke="%231E40AF" stroke-width="1" stroke-linejoin="round"/></svg>') 4 4, auto;
+}
+
+/* Cursor for interactive elements */
+button,
+a,
+input[type="button"],
+input[type="submit"],
+[role="button"],
+.cursor-pointer {
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><polygon points="8,4 8,28 24,16" fill="%234F46E5" stroke="%272D3748" stroke-width="1" stroke-linejoin="round"/></svg>') 4 4, auto;
+}
+
+/* Click ripple effect animation */
+@keyframes ripple {
+  0% {
+    width: 0;
+    height: 0;
+    opacity: 0.9;
+  }
+  70% {
+    width: 220px;
+    height: 220px;
+    opacity: 0.2;
+  }
+  100% {
+    width: 260px;
+    height: 260px;
+    opacity: 0;
+  }
+}
+
+/* Gradient text styling for headings */
+.gradient-text,
+h1,
+h2,
+h3,
+h4 {
+  background-image: linear-gradient(90deg, #38bdf8, #8b5cf6, #22c55e);
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: gradient-slide 8s ease infinite;
+}
+
+@keyframes gradient-slide {
+  0% {
+    background-position: 0% center;
+  }
+  50% {
+    background-position: 100% center;
+  }
+  100% {
+    background-position: 0% center;
+  }
+}
+
+/* Ripple effect for buttons */
+.ripple {
+  position: relative;
+  overflow: hidden;
+}
+.ripple::after {
+  content: '';
+  position: absolute;
+  top: var(--click-y, 50%);
+  left: var(--click-x, 50%);
+  transform: translate(-50%, -50%);
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.42), transparent 55%);
+  animation: ripple 0.55s ease-out forwards;
+  pointer-events: none;
+  filter: blur(1px);
+}
+
+/* Horizontal marquee for languages/tech logos */
+.marquee {
+  width: 100%;
+}
+.marquee-track {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  /* translate by half of track (we duplicate items for seamless loop) */
+  animation: marquee 18s linear infinite;
+}
+.marquee-track > * {
+  flex: 0 0 auto;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Pause animation on hover and respect reduced motion */
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none !important; }
+}
